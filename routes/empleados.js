@@ -3,33 +3,33 @@ const route = express.Router();
 
 route.get("/", (req, res) => {
   res.send({
-    message: "Lista de todos los empleados",
+    message: " Lista de empleados",
     status: 200,
-    type: "get empleados"
+    type: "GET empleados"
   });
 });
 
 route.post("/", (req, res) => {
   res.send({
-    message: "Creando un nuevo empleado",
+    message: " Empleado registrado correctamente",
     status: 200,
-    type: "post empleados"
+    type: "POST empleado"
   });
 });
 
 route.put("/", (req, res) => {
   res.send({
-    message: "Actualizando un empleado",
+    message: " Empleado actualizado correctamente",
     status: 200,
-    type: "put empleados"
+    type: "PUT empleado"
   });
 });
 
 route.delete("/", (req, res) => {
   res.send({
-    message: "Eliminando un empleado",
+    message: " Empleado eliminado correctamente",
     status: 200,
-    type: "delete empleados"
+    type: "DELETE empleado"
   });
 });
 

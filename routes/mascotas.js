@@ -3,33 +3,33 @@ const route = express.Router();
 
 route.get("/", (req, res) => {
   res.send({
-    message: "Lista de todas las mascotas",
+    message: " Lista de todas las mascotas",
     status: 200,
-    type: "get mascotas"
+    type: "GET mascotas"
   });
 });
 
 route.post("/", (req, res) => {
   res.send({
-    message: "Creando una nueva mascota",
+    message: " Mascota creada correctamente",
     status: 200,
-    type: "post mascotas"
+    type: "POST mascota"
   });
 });
 
 route.put("/", (req, res) => {
   res.send({
-    message: "Actualizando una mascota",
+    message: " Mascota actualizada correctamente",
     status: 200,
-    type: "put mascotas"
+    type: "PUT mascota"
   });
 });
 
 route.delete("/", (req, res) => {
   res.send({
-    message: "Eliminando una mascota",
+    message: " Mascota eliminada correctamente",
     status: 200,
-    type: "delete mascotas"
+    type: "DELETE mascota"
   });
 });
 

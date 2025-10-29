@@ -3,33 +3,33 @@ const route = express.Router();
 
 route.get("/", (req, res) => {
   res.send({
-    message: "Lista de todos los clientes",
+    message: "Lista de clientes",
     status: 200,
-    type: "get clientes"
+    type: "GET clientes"
   });
 });
 
 route.post("/", (req, res) => {
   res.send({
-    message: "Creando un nuevo cliente",
+    message: "Cliente registrado correctamente",
     status: 200,
-    type: "post clientes"
+    type: "POST cliente"
   });
 });
 
 route.put("/", (req, res) => {
   res.send({
-    message: "Actualizando un cliente",
+    message: " Cliente actualizado correctamente",
     status: 200,
-    type: "put clientes"
+    type: "PUT cliente"
   });
 });
 
 route.delete("/", (req, res) => {
   res.send({
-    message: "Eliminando un cliente",
+    message: " Cliente eliminado correctamente",
     status: 200,
-    type: "delete clientes"
+    type: "DELETE cliente"
   });
 });
 
